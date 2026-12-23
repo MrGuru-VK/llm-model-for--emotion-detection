@@ -1,0 +1,72 @@
+ ============================================================
+DEVICE : cuda
+GPU : Tesla T4
+============================================================
+
+Loading Dataset...
+Samples : 55000
+
+Emotion Distribution
+
+label
+frustrated    5000
+excited       5000
+neutral       5000
+confused      5000
+surprised     5000
+angry         5000
+disgusted     5000
+fearful       5000
+anxious       5000
+happy         5000
+sad           5000
+Name: count, dtype: int64
+
+Detected Classes
+
+0 -> angry
+1 -> anxious
+2 -> confused
+3 -> disgusted
+4 -> excited
+5 -> fearful
+6 -> frustrated
+7 -> happy
+8 -> neutral
+9 -> sad
+10 -> surprised
+
+Dataset Split
+Train : 44000
+Validation : 5500
+Test : 5500
+
+Loading Tokenizer...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+tokenizer_config.json: 100% 48.0/48.0 [00:00<00:00, 4.97kB/s]vocab.txt: 100% 232k/232k [00:00<00:00, 6.78MB/s]tokenizer.json: 100% 466k/466k [00:00<00:00, 5.34MB/s]Tokenizer Loaded
+
+Datasets Created Successfully
+
+Loading DistilBERT...
+
+config.json: 100% 483/483 [00:00<00:00, 35.9kB/s]model.safetensors: reconstructing file: 100%  268MB /  268MB, 25.2MB/s  model.safetensors: downloading bytes:   250MB, 23.0MB/s  Loading weights: 100% 100/100 [00:00<00:00, 3159.91it/s][transformers] DistilBertForSequenceClassification LOAD REPORT from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Model Loaded Successfully
+
+Ready for Training...
+
